@@ -1,0 +1,23 @@
+[project]
+name = "rag-ai-agent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "dotenv>=0.9.9",
+    "fastapi>=0.135.2",
+    "inngest>=0.5.18",
+    "llama-index>=0.14.20",
+    "llama-index-core>=0.14.19",
+    "llama-index-readers-file>=0.6.0",
+    "openai>=2.30.0",
+    "python-dotenv>=1.2.2",
+    "python-multipart>=0.0.22",
+    "qdrant-client>=1.17.1",
+    "sentence-transformers>=5.3.0",
+    "streamlit>=1.56.0",
+    "torch>=2.10.0",
+    "transformers>=5.5.0",
+    "uvicorn>=0.42.0",
+]
